@@ -1,0 +1,16 @@
+E:\charpprojects\BankAccountsApp\bin\Debug\net8.0-windows\BankAccountsApp.exe
+E:\charpprojects\BankAccountsApp\bin\Debug\net8.0-windows\BankAccountsApp.deps.json
+E:\charpprojects\BankAccountsApp\bin\Debug\net8.0-windows\BankAccountsApp.runtimeconfig.json
+E:\charpprojects\BankAccountsApp\bin\Debug\net8.0-windows\BankAccountsApp.dll
+E:\charpprojects\BankAccountsApp\bin\Debug\net8.0-windows\BankAccountsApp.pdb
+E:\charpprojects\BankAccountsApp\obj\Debug\net8.0-windows\BankAccountsApp.csproj.GenerateResource.cache
+E:\charpprojects\BankAccountsApp\obj\Debug\net8.0-windows\BankAccountsApp.GeneratedMSBuildEditorConfig.editorconfig
+E:\charpprojects\BankAccountsApp\obj\Debug\net8.0-windows\BankAccountsApp.AssemblyInfoInputs.cache
+E:\charpprojects\BankAccountsApp\obj\Debug\net8.0-windows\BankAccountsApp.AssemblyInfo.cs
+E:\charpprojects\BankAccountsApp\obj\Debug\net8.0-windows\BankAccountsApp.csproj.CoreCompileInputs.cache
+E:\charpprojects\BankAccountsApp\obj\Debug\net8.0-windows\BankAccountsApp.dll
+E:\charpprojects\BankAccountsApp\obj\Debug\net8.0-windows\refint\BankAccountsApp.dll
+E:\charpprojects\BankAccountsApp\obj\Debug\net8.0-windows\BankAccountsApp.pdb
+E:\charpprojects\BankAccountsApp\obj\Debug\net8.0-windows\BankAccountsApp.genruntimeconfig.cache
+E:\charpprojects\BankAccountsApp\obj\Debug\net8.0-windows\ref\BankAccountsApp.dll
+E:\charpprojects\BankAccountsApp\obj\Debug\net8.0-windows\BankAccountsApp.BankAccountProgram.resources
